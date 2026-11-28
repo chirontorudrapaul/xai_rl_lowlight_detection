@@ -1,0 +1,4 @@
+Split,Checked,Corrupted,Non-RGB,Empty GT,OOB Boxes,Res Range (WxH),Mean Lum,Mean Aspect
+ACDC_Val_Full,406,0,0,8,0,1920x1080 - 1920x1080,100.78,1.78
+ACDC_Train_Clean,390,0,0,9,0,1920x1080 - 1920x1080,92.8,1.78
+ExDark_Sample,200,0,0,0,0,326x224 - 3264x2448,36.25,1.36

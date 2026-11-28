@@ -1,0 +1,4 @@
+Comparison,N Images,Mean Delta F1,95% Bootstrap CI,Wilcoxon p-value,Significant (p<0.05)
+M5 PPO vs. M0 Raw,398,0.0057,"[-0.0075, +0.0180]",1.0546e-01,NO
+M5 PPO vs. Zero-DCE,398,0.0043,"[-0.0107, +0.0201]",3.9067e-01,NO
+M5 PPO vs. CLAHE_Mild,398,0.0,"[+0.0000, +0.0000]",1.0000e+00,NO

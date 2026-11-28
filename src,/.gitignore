@@ -1,0 +1,27 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Datasets & Auto-Downloaded Model Weights (never commit to Git)
+*.pt
+*.pth
+data/
+datasets/
+ACDC/
+ExDark/
+runs/
+output/
+
+# Ignore large archives, but explicitly KEEP the 171 KB PPO checkpoints
+*.zip
+!checkpoints/ppo_*.zip
