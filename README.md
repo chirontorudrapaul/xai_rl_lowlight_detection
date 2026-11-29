@@ -1,13 +1,13 @@
 # Explainable Reinforcement Learning for Adaptive Low-Light Image Enhancement and Robust Object Detection (`v5`)
 
 [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/heyboss/cv-project)
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://xai-rl-lowlight.streamlit.app)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://xairllowlightdetection-bychironto.streamlit.app/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.11%2B-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 > **Official implementation, trained PPO checkpoints, and forensic audit artifacts** for:  
 > *"Auditing Explainable Reinforcement Learning for Adaptive Low-Light Enhancement in Adverse-Weather Object Detection: Leakage Hygiene, Calibration, and Cross-Architecture Limits"*  
-> **Authors:** Arnob Das, Chironto Rudra Paul, and Md. Jahidul Islam — Department of Computer Science and Engineering, North East University Bangladesh (NEUB), Sylhet, Bangladesh.
+> **Authors:** Chironto Rudra Paul,Arnob Das — Department of Computer Science and Engineering, North East University Bangladesh (NEUB), Sylhet, Bangladesh.
 
 <p align="center">
   <img src="results/figures/fig6_gradcam_attention_v5.png" alt="Grad-CAM Spatial Attention Verification" width="95%"/>
